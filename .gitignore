@@ -111,3 +111,12 @@ dist
 
 # TernJS port file
 .tern-port
+
+# Miami Local Guide
+out
+.env.local
+.env.*.local
+.idea
+.DS_Store
+data/miami.db
+data/miami.db-*

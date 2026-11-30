@@ -1,0 +1,25 @@
+{
+  "name": "openmel-hackathon",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot src/index.ts",
+    "seed": "bun scripts/seed.ts",
+    "seed:generate": "bun scripts/generate-seed.ts",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "@hono/mcp": "^0.3.6",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "hono": "^4.13.23",
+    "zod": "^4.6.7"
+  }
+}

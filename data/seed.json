@@ -1,0 +1,1388 @@
+{
+  "businesses": [
+    {
+      "id": "marea-brava-cevicheria",
+      "name": "Marea Brava Cevichería",
+      "category": "food",
+      "neighborhood": "brickell",
+      "address": "1010 Brickell Ave, Miami, FL 33131",
+      "price_level": 2,
+      "tags": [
+        "peruvian",
+        "seafood",
+        "ceviche",
+        "date-night",
+        "indoor"
+      ],
+      "description": "Tiny Peruvian-Nikkei spot tucked under a Brickell tower, where the leche de tigre comes out ice-cold and the pisco sours come out fast. Locals line up after work.",
+      "hours": {
+        "mon": "17:00-22:00",
+        "tue": "12:00-22:30",
+        "wed": "12:00-22:30",
+        "thu": "12:00-22:30",
+        "fri": "12:00-23:30",
+        "sat": "12:00-23:30",
+        "sun": "12:00-21:00"
+      },
+      "lat": 25.7637,
+      "lng": -80.1918,
+      "menu": [
+        {
+          "name": "Lomo saltado",
+          "description": "Wok-seared beef, onions, tomato, fries and rice",
+          "price": 24
+        },
+        {
+          "name": "Ají de gallina",
+          "description": "Creamy shredded chicken in ají amarillo sauce",
+          "price": 19
+        },
+        {
+          "name": "Causa limeña",
+          "description": "Chilled potato terrine with crab salad",
+          "price": 15
+        },
+        {
+          "name": "Pisco sour",
+          "description": "Classic, frothy and tart",
+          "price": 13
+        }
+      ],
+      "today": {
+        "dish_of_day": "Ceviche de corvina",
+        "dish_price": 21,
+        "availability": "busy",
+        "availability_note": "Short wait, ~15 min",
+        "weather": "partly-cloudy",
+        "note": "Fresh corvina just in from the Keys — leche de tigre shots on the house at the bar"
+      }
+    },
+    {
+      "id": "brasa-barrio",
+      "name": "Brasa & Barrio",
+      "category": "food",
+      "neighborhood": "brickell",
+      "address": "88 SW 7th St, Miami, FL 33130",
+      "price_level": 2,
+      "tags": [
+        "argentinian",
+        "steakhouse",
+        "grill",
+        "wine",
+        "date-night"
+      ],
+      "description": "Argentine parrilla with a wood-fired grill, Malbec by the glass and chimichurri you'll want to take home. Loud in the best way on weekends.",
+      "hours": {
+        "mon": "17:00-22:30",
+        "tue": "12:00-23:00",
+        "wed": "12:00-23:00",
+        "thu": "12:00-23:00",
+        "fri": "12:00-00:00",
+        "sat": "12:00-00:00",
+        "sun": "12:00-23:00"
+      },
+      "lat": 25.766,
+      "lng": -80.194,
+      "menu": [
+        {
+          "name": "Entraña",
+          "description": "Skirt steak with chimichurri",
+          "price": 32
+        },
+        {
+          "name": "Empanadas criollas",
+          "description": "Beef, egg and olive, two pieces",
+          "price": 9
+        },
+        {
+          "name": "Provoleta",
+          "description": "Grilled provolone with oregano",
+          "price": 12
+        },
+        {
+          "name": "Flan con dulce de leche",
+          "description": "House flan",
+          "price": 9
+        }
+      ],
+      "today": {
+        "dish_of_day": "Choripán with salsa criolla",
+        "dish_price": 12,
+        "availability": "open",
+        "availability_note": "Plenty of tables",
+        "weather": "partly-cloudy",
+        "note": "2-for-1 Malbec 5-7pm"
+      }
+    },
+    {
+      "id": "nonna-lucia-trattoria",
+      "name": "Nonna Lucia Trattoria",
+      "category": "food",
+      "neighborhood": "brickell",
+      "address": "1200 S Miami Ave, Miami, FL 33130",
+      "price_level": 2,
+      "tags": [
+        "italian",
+        "pasta",
+        "romantic",
+        "indoor",
+        "wine"
+      ],
+      "description": "Candlelit trattoria where the pasta is rolled every afternoon and Nonna's cacio e pepe is finished tableside in a pecorino wheel.",
+      "hours": {
+        "mon": "closed",
+        "tue": "17:00-22:30",
+        "wed": "17:00-22:30",
+        "thu": "17:00-22:30",
+        "fri": "17:00-23:30",
+        "sat": "12:00-23:30",
+        "sun": "12:00-21:30"
+      },
+      "lat": 25.7615,
+      "lng": -80.1935,
+      "menu": [
+        {
+          "name": "Cacio e pepe",
+          "description": "Finished in a pecorino wheel",
+          "price": 22
+        },
+        {
+          "name": "Burrata",
+          "description": "With heirloom tomatoes and basil",
+          "price": 16
+        },
+        {
+          "name": "Rigatoni alla vodka",
+          "description": "Spicy tomato cream",
+          "price": 21
+        },
+        {
+          "name": "Tiramisù",
+          "description": "Made every morning",
+          "price": 10
+        }
+      ],
+      "today": {
+        "dish_of_day": "Lasagna della nonna",
+        "dish_price": 23,
+        "availability": "busy",
+        "availability_note": "Bar seats only until 8pm",
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "arepa-republic",
+      "name": "Arepa Republic",
+      "category": "food",
+      "neighborhood": "brickell",
+      "address": "1414 SW 1st Ave, Miami, FL 33130",
+      "price_level": 1,
+      "tags": [
+        "venezuelan",
+        "arepas",
+        "casual",
+        "quick-bite",
+        "late-night"
+      ],
+      "description": "Venezuelan arepa counter stuffing corn pockets with reina pepiada and pabellón until late. Cheap, fast and beloved by the Brickell crowd.",
+      "hours": {
+        "mon": "08:00-23:00",
+        "tue": "08:00-23:00",
+        "wed": "08:00-23:00",
+        "thu": "08:00-23:00",
+        "fri": "08:00-02:00",
+        "sat": "09:00-02:00",
+        "sun": "09:00-21:00"
+      },
+      "lat": 25.7598,
+      "lng": -80.1966,
+      "menu": [
+        {
+          "name": "Arepa reina pepiada",
+          "description": "Chicken-avocado salad",
+          "price": 9.5
+        },
+        {
+          "name": "Arepa pabellón",
+          "description": "Shredded beef, black beans, plantain, cheese",
+          "price": 11
+        },
+        {
+          "name": "Tequeños",
+          "description": "Cheese sticks wrapped in dough, six pieces",
+          "price": 8
+        },
+        {
+          "name": "Papelón con limón",
+          "description": "Raw sugarcane lemonade",
+          "price": 4.5
+        }
+      ],
+      "today": {
+        "dish_of_day": "Cachapa con queso de mano",
+        "dish_price": 13,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "barra-del-muelle",
+      "name": "Barra del Muelle",
+      "category": "food",
+      "neighborhood": "south-beach",
+      "address": "820 Collins Ave, Miami Beach, FL 33139",
+      "price_level": 3,
+      "tags": [
+        "seafood",
+        "latin",
+        "ceviche",
+        "ocean-view",
+        "outdoor-seating"
+      ],
+      "description": "Breezy raw bar half a block from Ocean Drive with an open kitchen, a Latin-coastal menu and a killer view of the people-watching.",
+      "hours": {
+        "mon": "12:00-23:00",
+        "tue": "12:00-23:00",
+        "wed": "12:00-23:00",
+        "thu": "12:00-23:00",
+        "fri": "12:00-00:00",
+        "sat": "11:00-00:00",
+        "sun": "11:00-22:00"
+      },
+      "lat": 25.7779,
+      "lng": -80.1317,
+      "menu": [
+        {
+          "name": "Stone crab claws (seasonal)",
+          "description": "With mustard sauce",
+          "price": 48
+        },
+        {
+          "name": "Pulpo a la plancha",
+          "description": "Grilled octopus, potatoes, paprika",
+          "price": 29
+        },
+        {
+          "name": "Tostones con camarones",
+          "description": "Crispy plantains, garlic shrimp",
+          "price": 17
+        },
+        {
+          "name": "Key lime pie",
+          "description": "Graham crust, torched meringue",
+          "price": 11
+        }
+      ],
+      "today": {
+        "dish_of_day": "Ceviche mixto",
+        "dish_price": 24,
+        "availability": "full",
+        "availability_note": "Fully booked tonight — bar is walk-in",
+        "weather": "partly-cloudy",
+        "note": "Stone crab season is on!"
+      }
+    },
+    {
+      "id": "mango-shack",
+      "name": "Mango Shack",
+      "category": "food",
+      "neighborhood": "south-beach",
+      "address": "1450 Washington Ave, Miami Beach, FL 33139",
+      "price_level": 1,
+      "tags": [
+        "caribbean",
+        "casual",
+        "quick-bite",
+        "beach",
+        "outdoor-seating"
+      ],
+      "description": "Neon-painted beach shack doing jerk chicken bowls, fish tacos and mango smoothies for sandy feet.",
+      "hours": {
+        "mon": "10:00-22:00",
+        "tue": "10:00-22:00",
+        "wed": "10:00-22:00",
+        "thu": "10:00-22:00",
+        "fri": "10:00-00:00",
+        "sat": "10:00-00:00",
+        "sun": "10:00-22:00"
+      },
+      "lat": 25.7865,
+      "lng": -80.1323,
+      "menu": [
+        {
+          "name": "Jerk chicken bowl",
+          "description": "Rice and peas, slaw, plantains",
+          "price": 14
+        },
+        {
+          "name": "Mahi fish tacos",
+          "description": "Two tacos, mango salsa",
+          "price": 13
+        },
+        {
+          "name": "Mango smoothie",
+          "description": "Fresh mango and lime",
+          "price": 7
+        }
+      ],
+      "today": {
+        "dish_of_day": "Conch fritters",
+        "dish_price": 11,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": "Happy hour 4-7pm"
+      }
+    },
+    {
+      "id": "calle-ocho-kitchen",
+      "name": "Calle Ocho Kitchen",
+      "category": "food",
+      "neighborhood": "little-havana",
+      "address": "1530 SW 8th St, Miami, FL 33135",
+      "price_level": 1,
+      "tags": [
+        "cuban",
+        "family-friendly",
+        "classic",
+        "breakfast",
+        "ventanita"
+      ],
+      "description": "A family-run Cuban diner with a walk-up ventanita, Formica counters, and ropa vieja that tastes like abuela's. Cafecito is $1.50.",
+      "hours": {
+        "mon": "07:00-22:00",
+        "tue": "07:00-22:00",
+        "wed": "07:00-22:00",
+        "thu": "07:00-22:00",
+        "fri": "07:00-00:00",
+        "sat": "07:00-00:00",
+        "sun": "08:00-21:00"
+      },
+      "lat": 25.7656,
+      "lng": -80.2185,
+      "menu": [
+        {
+          "name": "Ropa vieja",
+          "description": "Shredded beef, rice, black beans, maduros",
+          "price": 16
+        },
+        {
+          "name": "Sándwich cubano",
+          "description": "Pork, ham, Swiss, pickles, mustard",
+          "price": 11
+        },
+        {
+          "name": "Croquetas de jamón",
+          "description": "Three ham croquettes",
+          "price": 4.5
+        },
+        {
+          "name": "Cafecito",
+          "description": "Cuban espresso",
+          "price": 1.5
+        }
+      ],
+      "today": {
+        "dish_of_day": "Lechón asado con moros",
+        "dish_price": 15,
+        "availability": "busy",
+        "availability_note": "Line out the door at lunch",
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "el-fogon-de-medellin",
+      "name": "El Fogón de Medellín",
+      "category": "food",
+      "neighborhood": "little-havana",
+      "address": "2100 SW 8th St, Miami, FL 33135",
+      "price_level": 1,
+      "tags": [
+        "colombian",
+        "family-friendly",
+        "hearty",
+        "casual"
+      ],
+      "description": "Colombian comfort food: bandeja paisa piled high, fresh arepas de choclo and avena to wash it down.",
+      "hours": {
+        "mon": "closed",
+        "tue": "09:00-21:30",
+        "wed": "09:00-21:30",
+        "thu": "09:00-21:30",
+        "fri": "09:00-23:00",
+        "sat": "09:00-23:00",
+        "sun": "09:00-21:30"
+      },
+      "lat": 25.765,
+      "lng": -80.2265,
+      "menu": [
+        {
+          "name": "Bandeja paisa",
+          "description": "Beans, rice, chicharrón, chorizo, egg, arepa, avocado",
+          "price": 19
+        },
+        {
+          "name": "Arepa de choclo",
+          "description": "Sweet corn arepa with quesito",
+          "price": 7
+        },
+        {
+          "name": "Sancocho de gallina",
+          "description": "Hen stew with yuca and plantain",
+          "price": 15
+        }
+      ],
+      "today": {
+        "dish_of_day": "Ajiaco santafereño",
+        "dish_price": 16,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "lakou-kreyol",
+      "name": "Lakou Kreyòl",
+      "category": "food",
+      "neighborhood": "wynwood",
+      "address": "2600 NW 2nd Ave, Miami, FL 33127",
+      "price_level": 2,
+      "tags": [
+        "haitian",
+        "caribbean",
+        "colorful",
+        "patio",
+        "live-music"
+      ],
+      "description": "A courtyard Haitian kitchen in Wynwood with griot, pikliz and a compas band on Friday nights under the mural.",
+      "hours": {
+        "mon": "closed",
+        "tue": "12:00-22:00",
+        "wed": "12:00-22:00",
+        "thu": "12:00-22:00",
+        "fri": "12:00-00:00",
+        "sat": "12:00-00:00",
+        "sun": "12:00-22:00"
+      },
+      "lat": 25.8007,
+      "lng": -80.199,
+      "menu": [
+        {
+          "name": "Griot",
+          "description": "Fried pork shoulder with pikliz and bannann peze",
+          "price": 19
+        },
+        {
+          "name": "Diri djon djon",
+          "description": "Black mushroom rice",
+          "price": 9
+        },
+        {
+          "name": "Legim",
+          "description": "Vegetable and beef stew",
+          "price": 17
+        },
+        {
+          "name": "Akra",
+          "description": "Malanga fritters",
+          "price": 8
+        }
+      ],
+      "today": {
+        "dish_of_day": "Lambi (conch) creole",
+        "dish_price": 22,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": "Compas band at 8pm"
+      }
+    },
+    {
+      "id": "smoke-mural",
+      "name": "Smoke & Mural",
+      "category": "food",
+      "neighborhood": "wynwood",
+      "address": "250 NW 24th St, Miami, FL 33127",
+      "price_level": 2,
+      "tags": [
+        "bbq",
+        "american",
+        "craft-beer",
+        "outdoor-seating",
+        "groups"
+      ],
+      "description": "Texas-style smokehouse in a converted warehouse, brisket by the half pound and local craft taps.",
+      "hours": {
+        "mon": "11:30-23:00",
+        "tue": "11:30-23:00",
+        "wed": "11:30-23:00",
+        "thu": "11:30-23:00",
+        "fri": "11:30-01:00",
+        "sat": "11:30-01:00",
+        "sun": "11:30-23:00"
+      },
+      "lat": 25.7998,
+      "lng": -80.199,
+      "menu": [
+        {
+          "name": "Brisket",
+          "description": "Half pound, 14-hour smoke",
+          "price": 21
+        },
+        {
+          "name": "Guava BBQ ribs",
+          "description": "Half rack",
+          "price": 24
+        },
+        {
+          "name": "Mac & cheese",
+          "description": "Three-cheese",
+          "price": 7
+        }
+      ],
+      "today": null
+    },
+    {
+      "id": "la-caleta-grove",
+      "name": "La Caleta Grove",
+      "category": "food",
+      "neighborhood": "coconut-grove",
+      "address": "3390 Mary St, Miami, FL 33133",
+      "price_level": 3,
+      "tags": [
+        "seafood",
+        "mediterranean",
+        "waterfront",
+        "outdoor-seating",
+        "brunch"
+      ],
+      "description": "Leafy terrace a stroll from the bayfront, grilling whole fish over olive wood with Mediterranean sides.",
+      "hours": {
+        "mon": "closed",
+        "tue": "11:30-22:00",
+        "wed": "11:30-22:00",
+        "thu": "11:30-22:00",
+        "fri": "11:30-23:00",
+        "sat": "10:30-23:00",
+        "sun": "10:30-21:00"
+      },
+      "lat": 25.728,
+      "lng": -80.241,
+      "menu": [
+        {
+          "name": "Whole branzino",
+          "description": "Lemon, capers, olive oil",
+          "price": 38
+        },
+        {
+          "name": "Grilled octopus",
+          "description": "Fava purée",
+          "price": 26
+        },
+        {
+          "name": "Mezze plate",
+          "description": "Hummus, muhammara, labneh",
+          "price": 18
+        }
+      ],
+      "today": {
+        "dish_of_day": "Hogfish a la plancha",
+        "dish_price": 34,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "gables-tapas-bar",
+      "name": "Gables Tapas Bar",
+      "category": "food",
+      "neighborhood": "coral-gables",
+      "address": "250 Miracle Mile, Coral Gables, FL 33134",
+      "price_level": 3,
+      "tags": [
+        "spanish",
+        "tapas",
+        "wine",
+        "date-night"
+      ],
+      "description": "Spanish tapas and sherry on Miracle Mile, with jamón ibérico carved at the bar and paella for two on weekends.",
+      "hours": {
+        "mon": "closed",
+        "tue": "12:00-22:30",
+        "wed": "12:00-22:30",
+        "thu": "12:00-22:30",
+        "fri": "12:00-23:30",
+        "sat": "12:00-23:30",
+        "sun": "12:00-22:30"
+      },
+      "lat": 25.7497,
+      "lng": -80.2588,
+      "menu": [
+        {
+          "name": "Paella valenciana",
+          "description": "For two",
+          "price": 54
+        },
+        {
+          "name": "Gambas al ajillo",
+          "description": "Garlic shrimp",
+          "price": 16
+        },
+        {
+          "name": "Jamón ibérico",
+          "description": "Hand-carved, 50g",
+          "price": 24
+        }
+      ],
+      "today": {
+        "dish_of_day": "Paella negra",
+        "dish_price": 52,
+        "availability": "open",
+        "availability_note": "Patio tables free",
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "ventanita-la-tacita",
+      "name": "Ventanita La Tacita",
+      "category": "cafe",
+      "neighborhood": "little-havana",
+      "address": "1700 SW 8th St, Miami, FL 33135",
+      "price_level": 1,
+      "tags": [
+        "cuban",
+        "coffee",
+        "bakery",
+        "breakfast",
+        "ventanita"
+      ],
+      "description": "The window where Calle Ocho gets its cortadito. Pastelitos de guayaba come out of the oven every hour.",
+      "hours": {
+        "mon": "06:00-20:00",
+        "tue": "06:00-20:00",
+        "wed": "06:00-20:00",
+        "thu": "06:00-20:00",
+        "fri": "06:00-20:00",
+        "sat": "06:00-20:00",
+        "sun": "07:00-18:00"
+      },
+      "lat": 25.7655,
+      "lng": -80.221,
+      "menu": [
+        {
+          "name": "Cortadito",
+          "description": "Espresso with steamed milk",
+          "price": 2.5
+        },
+        {
+          "name": "Pastelito de guayaba y queso",
+          "description": "Guava and cream cheese pastry",
+          "price": 1.75
+        },
+        {
+          "name": "Colada",
+          "description": "Cuban espresso to share",
+          "price": 2
+        },
+        {
+          "name": "Tostada cubana",
+          "description": "Pressed buttered bread",
+          "price": 3
+        }
+      ],
+      "today": {
+        "dish_of_day": "Pastelito de carne",
+        "dish_price": 2,
+        "availability": "busy",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "brickell-grind-coffee",
+      "name": "Brickell Grind Coffee",
+      "category": "cafe",
+      "neighborhood": "brickell",
+      "address": "901 S Miami Ave, Miami, FL 33130",
+      "price_level": 2,
+      "tags": [
+        "coffee",
+        "specialty-coffee",
+        "wifi",
+        "laptop-friendly",
+        "brunch"
+      ],
+      "description": "Third-wave coffee bar with single-origin pour-overs, avocado toast and plenty of outlets for remote workers.",
+      "hours": {
+        "mon": "07:00-18:00",
+        "tue": "07:00-18:00",
+        "wed": "07:00-18:00",
+        "thu": "07:00-18:00",
+        "fri": "07:00-18:00",
+        "sat": "08:00-17:00",
+        "sun": "08:00-15:00"
+      },
+      "lat": 25.765,
+      "lng": -80.1937,
+      "menu": [
+        {
+          "name": "Cold brew",
+          "description": "18-hour steep",
+          "price": 6
+        },
+        {
+          "name": "Avocado toast",
+          "description": "Sourdough, chili flakes, egg",
+          "price": 13
+        },
+        {
+          "name": "Oat latte",
+          "description": "Double shot",
+          "price": 6.5
+        }
+      ],
+      "today": {
+        "dish_of_day": "Guava cold brew",
+        "dish_price": 7,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "pan-de-bono-co",
+      "name": "Pan de Bono & Co",
+      "category": "cafe",
+      "neighborhood": "coral-gables",
+      "address": "2300 Ponce de Leon Blvd, Coral Gables, FL 33134",
+      "price_level": 1,
+      "tags": [
+        "colombian",
+        "bakery",
+        "breakfast",
+        "coffee"
+      ],
+      "description": "Colombian bakery where the pan de bono is warm, the almojábanas are fluffy and the tinto never stops flowing.",
+      "hours": {
+        "mon": "07:00-19:00",
+        "tue": "07:00-19:00",
+        "wed": "07:00-19:00",
+        "thu": "07:00-19:00",
+        "fri": "07:00-19:00",
+        "sat": "07:00-19:00",
+        "sun": "08:00-15:00"
+      },
+      "lat": 25.751,
+      "lng": -80.2585,
+      "menu": [
+        {
+          "name": "Pan de bono",
+          "description": "Cheese bread",
+          "price": 1.5
+        },
+        {
+          "name": "Almojábana",
+          "description": "Cheese corn bun",
+          "price": 1.75
+        },
+        {
+          "name": "Tinto",
+          "description": "Colombian black coffee",
+          "price": 2
+        }
+      ],
+      "today": {
+        "dish_of_day": "Buñuelos",
+        "dish_price": 1.5,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "grove-garden-cafe",
+      "name": "Grove Garden Café",
+      "category": "cafe",
+      "neighborhood": "coconut-grove",
+      "address": "3015 Grand Ave, Miami, FL 33133",
+      "price_level": 2,
+      "tags": [
+        "coffee",
+        "brunch",
+        "vegan-friendly",
+        "garden",
+        "outdoor-seating"
+      ],
+      "description": "A shaded garden café under banyan trees, serving açaí bowls, guava pastries and Cuban-style lattes.",
+      "hours": {
+        "mon": "07:30-16:00",
+        "tue": "07:30-16:00",
+        "wed": "07:30-16:00",
+        "thu": "07:30-16:00",
+        "fri": "07:30-16:00",
+        "sat": "08:00-17:00",
+        "sun": "08:00-17:00"
+      },
+      "lat": 25.7277,
+      "lng": -80.243,
+      "menu": [
+        {
+          "name": "Açaí bowl",
+          "description": "Granola, banana, honey",
+          "price": 12
+        },
+        {
+          "name": "Café con leche",
+          "description": "Cuban-style latte",
+          "price": 4.5
+        },
+        {
+          "name": "Guava croissant",
+          "description": "Flaky, filled",
+          "price": 5
+        }
+      ],
+      "today": null
+    },
+    {
+      "id": "sabor-rooftop",
+      "name": "Sabor Rooftop",
+      "category": "nightlife",
+      "neighborhood": "brickell",
+      "address": "1100 Brickell Bay Dr, Miami, FL 33131",
+      "price_level": 3,
+      "tags": [
+        "rooftop",
+        "cocktails",
+        "skyline-view",
+        "dj",
+        "date-night"
+      ],
+      "description": "Rooftop lounge 40 floors up with skyline views, mojito towers and a house DJ from 10pm.",
+      "hours": {
+        "mon": "closed",
+        "tue": "17:00-01:00",
+        "wed": "17:00-01:00",
+        "thu": "17:00-01:00",
+        "fri": "17:00-03:00",
+        "sat": "17:00-03:00",
+        "sun": "16:00-00:00"
+      },
+      "lat": 25.763,
+      "lng": -80.1895,
+      "menu": [
+        {
+          "name": "Passion fruit mojito",
+          "description": "Rum, mint, maracuyá",
+          "price": 18
+        },
+        {
+          "name": "Spicy margarita",
+          "description": "Jalapeño, mezcal rinse",
+          "price": 19
+        },
+        {
+          "name": "Ceviche tostadas",
+          "description": "Bar bite",
+          "price": 16
+        }
+      ],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": "DJ set from 10pm; indoor lounge open if it rains"
+      }
+    },
+    {
+      "id": "club-clave",
+      "name": "Club Clave",
+      "category": "nightlife",
+      "neighborhood": "little-havana",
+      "address": "1550 SW 8th St, Miami, FL 33135",
+      "price_level": 2,
+      "tags": [
+        "salsa",
+        "live-music",
+        "dancing",
+        "cuban",
+        "cocktails"
+      ],
+      "description": "Old-school salsa club with a live son cubano band, free dance lessons at 8pm and mojitos by the pitcher.",
+      "hours": {
+        "mon": "closed",
+        "tue": "closed",
+        "wed": "19:00-02:00",
+        "thu": "19:00-02:00",
+        "fri": "19:00-03:00",
+        "sat": "19:00-03:00",
+        "sun": "19:00-02:00"
+      },
+      "lat": 25.7657,
+      "lng": -80.219,
+      "menu": [
+        {
+          "name": "Mojito",
+          "description": "Classic Havana style",
+          "price": 12
+        },
+        {
+          "name": "Cuba libre",
+          "description": "Rum, cola, lime",
+          "price": 10
+        },
+        {
+          "name": "Croquetas platter",
+          "description": "Ham and chicken",
+          "price": 12
+        }
+      ],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": "Live salsa band at 9pm, free lesson at 8pm"
+      }
+    },
+    {
+      "id": "neon-palms-lounge",
+      "name": "Neon Palms Lounge",
+      "category": "nightlife",
+      "neighborhood": "south-beach",
+      "address": "1235 Washington Ave, Miami Beach, FL 33139",
+      "price_level": 3,
+      "tags": [
+        "club",
+        "dj",
+        "art-deco",
+        "dancing",
+        "late-night"
+      ],
+      "description": "Art-deco lounge with pink neon, house music and a dance floor that fills after midnight.",
+      "hours": {
+        "mon": "closed",
+        "tue": "closed",
+        "wed": "closed",
+        "thu": "22:00-05:00",
+        "fri": "22:00-05:00",
+        "sat": "22:00-05:00",
+        "sun": "22:00-05:00"
+      },
+      "lat": 25.7838,
+      "lng": -80.132,
+      "menu": [
+        {
+          "name": "Bottle service",
+          "description": "Per bottle, starts at",
+          "price": 350
+        },
+        {
+          "name": "Frozen piña colada",
+          "description": "Rum, coconut, pineapple",
+          "price": 18
+        }
+      ],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "busy",
+        "availability_note": "Guest list recommended",
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "wynwood-tap-yard",
+      "name": "Wynwood Tap Yard",
+      "category": "nightlife",
+      "neighborhood": "wynwood",
+      "address": "2700 NW 2nd Ave, Miami, FL 33127",
+      "price_level": 2,
+      "tags": [
+        "craft-beer",
+        "outdoor-seating",
+        "food-trucks",
+        "murals",
+        "groups"
+      ],
+      "description": "Open-air beer garden surrounded by murals, 30 local taps and a rotating line of food trucks.",
+      "hours": {
+        "mon": "16:00-00:00",
+        "tue": "16:00-00:00",
+        "wed": "16:00-00:00",
+        "thu": "16:00-00:00",
+        "fri": "14:00-02:00",
+        "sat": "12:00-02:00",
+        "sun": "12:00-22:00"
+      },
+      "lat": 25.8015,
+      "lng": -80.1988,
+      "menu": [
+        {
+          "name": "Local IPA",
+          "description": "Rotating Miami brewery",
+          "price": 8
+        },
+        {
+          "name": "Flight of 4",
+          "description": "Pick any four",
+          "price": 14
+        },
+        {
+          "name": "Cuban sliders",
+          "description": "From the truck",
+          "price": 12
+        }
+      ],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": "Trivia night at 8pm"
+      }
+    },
+    {
+      "id": "domino-cigar-guayabera",
+      "name": "Domino Cigar & Guayabera",
+      "category": "shopping",
+      "neighborhood": "little-havana",
+      "address": "1620 SW 8th St, Miami, FL 33135",
+      "price_level": 2,
+      "tags": [
+        "cuban",
+        "cigars",
+        "souvenirs",
+        "handmade"
+      ],
+      "description": "Watch cigars being rolled by hand, then try on a linen guayabera. The perfect Little Havana souvenir stop.",
+      "hours": {
+        "mon": "10:00-19:00",
+        "tue": "10:00-19:00",
+        "wed": "10:00-19:00",
+        "thu": "10:00-19:00",
+        "fri": "10:00-19:00",
+        "sat": "10:00-19:00",
+        "sun": "11:00-17:00"
+      },
+      "lat": 25.7656,
+      "lng": -80.22,
+      "menu": [
+        {
+          "name": "Hand-rolled cigar",
+          "description": "Rolled in-store",
+          "price": 9
+        },
+        {
+          "name": "Linen guayabera",
+          "description": "Classic four-pocket",
+          "price": 65
+        }
+      ],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": "Live rolling demo at 3pm"
+      }
+    },
+    {
+      "id": "calle-arte-market",
+      "name": "Calle Arte Market",
+      "category": "shopping",
+      "neighborhood": "wynwood",
+      "address": "2500 NW 2nd Ave, Miami, FL 33127",
+      "price_level": 2,
+      "tags": [
+        "local-artists",
+        "prints",
+        "souvenirs",
+        "vintage"
+      ],
+      "description": "Collective boutique selling prints, ceramics and vintage tees from Miami artists.",
+      "hours": {
+        "mon": "11:00-20:00",
+        "tue": "11:00-20:00",
+        "wed": "11:00-20:00",
+        "thu": "11:00-20:00",
+        "fri": "11:00-22:00",
+        "sat": "11:00-22:00",
+        "sun": "11:00-20:00"
+      },
+      "lat": 25.7995,
+      "lng": -80.199,
+      "menu": [
+        {
+          "name": "Mural print",
+          "description": "Signed A3 print",
+          "price": 35
+        },
+        {
+          "name": "Hand-painted tote",
+          "description": "One of a kind",
+          "price": 28
+        }
+      ],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "casa-orquidea-design",
+      "name": "Casa Orquídea Design",
+      "category": "shopping",
+      "neighborhood": "design-district",
+      "address": "140 NE 39th St, Miami, FL 33137",
+      "price_level": 4,
+      "tags": [
+        "design",
+        "luxury",
+        "home-decor",
+        "fashion"
+      ],
+      "description": "Latin American design gallery-shop with hand-woven textiles, furniture and jewelry from independent makers.",
+      "hours": {
+        "mon": "11:00-19:00",
+        "tue": "11:00-19:00",
+        "wed": "11:00-19:00",
+        "thu": "11:00-19:00",
+        "fri": "11:00-19:00",
+        "sat": "11:00-19:00",
+        "sun": "12:00-18:00"
+      },
+      "lat": 25.813,
+      "lng": -80.1925,
+      "menu": [],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "wynwood-mural-walls",
+      "name": "Wynwood Mural Walls",
+      "category": "sights",
+      "neighborhood": "wynwood",
+      "address": "2520 NW 2nd Ave, Miami, FL 33127",
+      "price_level": 1,
+      "tags": [
+        "street-art",
+        "murals",
+        "photos",
+        "outdoor"
+      ],
+      "description": "Blocks of ever-changing street art; go early for photos or at sunset when the colors glow.",
+      "hours": {
+        "mon": "10:00-19:00",
+        "tue": "10:00-19:00",
+        "wed": "10:00-19:00",
+        "thu": "10:00-19:00",
+        "fri": "10:00-22:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-19:00"
+      },
+      "lat": 25.801,
+      "lng": -80.1994,
+      "menu": [],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "busy",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": "Guided walking tour at 11am"
+      }
+    },
+    {
+      "id": "villa-bahia-gardens",
+      "name": "Villa Bahía Gardens",
+      "category": "sights",
+      "neighborhood": "coconut-grove",
+      "address": "3251 S Miami Ave, Miami, FL 33129",
+      "price_level": 2,
+      "tags": [
+        "historic",
+        "gardens",
+        "museum",
+        "bay-view"
+      ],
+      "description": "A 1910s Mediterranean revival villa with formal gardens on Biscayne Bay. Quiet, shaded and very photogenic.",
+      "hours": {
+        "mon": "09:30-16:30",
+        "tue": "closed",
+        "wed": "09:30-16:30",
+        "thu": "09:30-16:30",
+        "fri": "09:30-16:30",
+        "sat": "09:30-16:30",
+        "sun": "09:30-16:30"
+      },
+      "lat": 25.7443,
+      "lng": -80.2104,
+      "menu": [],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "freedom-tower-gallery",
+      "name": "Freedom Tower Gallery",
+      "category": "sights",
+      "neighborhood": "downtown",
+      "address": "600 Biscayne Blvd, Miami, FL 33132",
+      "price_level": 1,
+      "tags": [
+        "museum",
+        "history",
+        "cuban-exile",
+        "indoor",
+        "rainy-day"
+      ],
+      "description": "Downtown gallery telling the story of Cuban exile in Miami, inside a landmark Mediterranean tower. Great rainy-day stop.",
+      "hours": {
+        "mon": "closed",
+        "tue": "10:00-17:00",
+        "wed": "10:00-17:00",
+        "thu": "10:00-17:00",
+        "fri": "10:00-17:00",
+        "sat": "10:00-17:00",
+        "sun": "10:00-17:00"
+      },
+      "lat": 25.7795,
+      "lng": -80.1897,
+      "menu": [],
+      "today": null
+    },
+    {
+      "id": "lummus-sands-beach",
+      "name": "Lummus Sands Beach",
+      "category": "outdoors",
+      "neighborhood": "south-beach",
+      "address": "Ocean Dr & 10th St, Miami Beach, FL 33139",
+      "price_level": 1,
+      "tags": [
+        "beach",
+        "swimming",
+        "lifeguard",
+        "free"
+      ],
+      "description": "Classic South Beach stretch with turquoise water, colorful lifeguard towers and art-deco backdrop.",
+      "hours": {
+        "mon": "06:00-22:00",
+        "tue": "06:00-22:00",
+        "wed": "06:00-22:00",
+        "thu": "06:00-22:00",
+        "fri": "06:00-22:00",
+        "sat": "06:00-22:00",
+        "sun": "06:00-22:00"
+      },
+      "lat": 25.781,
+      "lng": -80.1295,
+      "menu": [],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": "Calm waves, purple flag (jellyfish) not up",
+        "weather": "partly-cloudy",
+        "note": null
+      }
+    },
+    {
+      "id": "bayfront-grove-trail",
+      "name": "Bayfront Grove Trail",
+      "category": "outdoors",
+      "neighborhood": "coconut-grove",
+      "address": "2700 S Bayshore Dr, Miami, FL 33133",
+      "price_level": 1,
+      "tags": [
+        "walking",
+        "biking",
+        "bay-view",
+        "sunset",
+        "free"
+      ],
+      "description": "Shaded bayfront path under banyans, perfect for a morning jog or sunset stroll past the marinas.",
+      "hours": {
+        "mon": "06:00-21:00",
+        "tue": "06:00-21:00",
+        "wed": "06:00-21:00",
+        "thu": "06:00-21:00",
+        "fri": "06:00-21:00",
+        "sat": "06:00-21:00",
+        "sun": "06:00-21:00"
+      },
+      "lat": 25.7318,
+      "lng": -80.2335,
+      "menu": [],
+      "today": null
+    },
+    {
+      "id": "cape-sol-lighthouse-park",
+      "name": "Cape Sol Lighthouse Park",
+      "category": "outdoors",
+      "neighborhood": "key-biscayne",
+      "address": "1200 S Crandon Blvd, Key Biscayne, FL 33149",
+      "price_level": 1,
+      "tags": [
+        "beach",
+        "lighthouse",
+        "kayaking",
+        "nature",
+        "picnic"
+      ],
+      "description": "Southern tip of Key Biscayne with a historic lighthouse, calm beaches and kayak rentals.",
+      "hours": {
+        "mon": "08:00-18:00",
+        "tue": "08:00-18:00",
+        "wed": "08:00-18:00",
+        "thu": "08:00-18:00",
+        "fri": "08:00-18:00",
+        "sat": "08:00-18:00",
+        "sun": "08:00-18:00"
+      },
+      "lat": 25.6705,
+      "lng": -80.157,
+      "menu": [],
+      "today": {
+        "dish_of_day": null,
+        "dish_price": null,
+        "availability": "open",
+        "availability_note": null,
+        "weather": "rain",
+        "note": "Afternoon showers expected — lighthouse tours paused if lightning"
+      }
+    }
+  ]
+}
