@@ -4,6 +4,18 @@ A context-aware Miami guide that AI agents can call through MCP. Tourists chat t
 
 Built for the **OpenMel hackathon** (hosted by OpenMel).
 
+## Demo
+
+![Demo](docs/media/demo.gif)
+
+**Video (55 s):** [docs/media/demo-full.mp4](docs/media/demo-full.mp4). Per demo: [tourist](docs/media/demo-tourist.mp4), [business](docs/media/demo-business.mp4). Waits for Claude are sped up.
+
+| Tourist asks for ceviche | Business goes live | Tourist finds the new place |
+|---|---|---|
+| ![](docs/media/04-tourist-ceviche.png) | ![](docs/media/07-business-live.png) | ![](docs/media/08-tourist-finds-new-place.png) |
+
+All screenshots are in [docs/media/](docs/media/).
+
 ## How we build it
 
 We work across several AI agent environments, mainly **Mel** and **Claude** (Claude Code). All of them follow the same instructions in [AGENTS.md](AGENTS.md) (`CLAUDE.md` just imports it), so any agent can pick up where another left off. Progress is tracked in [PLAN.md](PLAN.md).
