@@ -84,6 +84,8 @@ bunx @modelcontextprotocol/inspector   # test /mcp manually
 
 ## Working style for agents
 
+- This repo is built in several AI agent environments, including **Mel** (OpenMel, the hackathon host) and **Claude Code**. This file is the shared instructions for all of them. Leave the repo in a state any of them can pick up: tick PLAN.md boxes and keep this file current.
+
 - Follow [PLAN.md](PLAN.md) phase by phase and tick the boxes as you go.
 - [DEMO.md](DEMO.md) is the acceptance test. If both demo scripts work, we're done.
 - Prefer the smallest change that makes the demo work. No tests beyond a quick `curl` or a browser check.

@@ -2,6 +2,12 @@
 
 A context-aware Miami guide that AI agents can call through MCP. Tourists chat to get recommendations from live local data, and businesses chat to publish their listing and daily updates (dish of the day, availability, weather).
 
+Built for the **OpenMel hackathon** (hosted by OpenMel).
+
+## How we build it
+
+We work across several AI agent environments, mainly **Mel** and **Claude** (Claude Code). All of them follow the same instructions in [AGENTS.md](AGENTS.md) (`CLAUDE.md` just imports it), so any agent can pick up where another left off. Progress is tracked in [PLAN.md](PLAN.md).
+
 ## Run it
 
 ```bash
