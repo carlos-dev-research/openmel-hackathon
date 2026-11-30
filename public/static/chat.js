@@ -100,6 +100,7 @@
         var err = (data && data.error) || ("The guide didn't answer (HTTP " + res.status + "). Try sending again.");
         bubble("error", err);
         view.pop(); // keep the failed turn out of history so a retry is clean
+        if (!input.value) { input.value = text; autosize(); } // let the user resend without retyping
       } else {
         apiMessages = Array.isArray(data.messages) ? data.messages : outgoing;
         bubble("assistant", data.reply);
@@ -110,6 +111,7 @@
     } catch (e) {
       t.remove();
       view.pop(); save();
+      if (!input.value) { input.value = text; autosize(); }
       bubble("error", "Can't reach the server. Check that it's running, then send again.");
     } finally {
       busy = false; send.disabled = false; input.focus();
@@ -218,7 +220,7 @@
   if (role === "business") {
     var listingEl = $("listing");
     var DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"];
-    var todayKey = DAYS[(new Date().getDay() + 6) % 7];
+    var todayKey = new Date().toLocaleDateString("en-US", { weekday: "short", timeZone: "America/New_York" }).toLowerCase(); // "today" = Miami date
     function fmtHours(h) { return h === "closed" ? "Closed" : esc(String(h).replace("-", " – ")); }
     async function loadListing() {
       if (!businessId) return;

@@ -25,7 +25,9 @@ const CATEGORY_ALIASES: Record<string, Category> = {
 };
 export function normalizeCategory(input: string): Category {
   const k = input.trim().toLowerCase();
-  const hit = CATEGORY_ALIASES[k] ?? Object.entries(CATEGORY_ALIASES).find(([a]) => k.includes(a))?.[1];
+  // Fallback: alias at the start of a word ("coffee shop", "bars"), so "theater" doesn't match "eat".
+  const hit = CATEGORY_ALIASES[k] ??
+    Object.entries(CATEGORY_ALIASES).find(([a]) => new RegExp(`(^|[^a-z])${a}`).test(k))?.[1];
   if (!hit) throw new Error(`Unknown category "${input}". Use one of: ${Object.keys(CATEGORIES).join(", ")}`);
   return hit;
 }
@@ -59,7 +61,11 @@ const slugify = (s: string) =>
 
 export function normalizeNeighborhood(input: string): Neighborhood {
   const k = input.trim().toLowerCase();
-  const hit = NEIGHBORHOOD_ALIASES[k] ?? (slugify(k) in NEIGHBORHOODS ? (slugify(k) as Neighborhood) : undefined);
+  const slug = slugify(k);
+  const hit = NEIGHBORHOOD_ALIASES[k] ?? (slug in NEIGHBORHOODS ? (slug as Neighborhood) : undefined) ??
+    // Fallback: a known slug inside the input ("Brickell area", "South Beach, Miami").
+    (Object.keys(NEIGHBORHOODS) as Neighborhood[]).find((n) => `-${slug}-`.includes(`-${n}-`)) ??
+    Object.entries(NEIGHBORHOOD_ALIASES).find(([a]) => `-${slug}-`.includes(`-${slugify(a)}-`))?.[1];
   if (!hit) throw new Error(`Unknown neighborhood "${input}". Use one of: ${Object.values(NEIGHBORHOODS).join(", ")}`);
   return hit;
 }
@@ -71,9 +77,9 @@ export function normalizePrice(input: string | number): 1 | 2 | 3 | 4 {
   const s = input.trim().toLowerCase();
   if (/^\$+$/.test(s)) return Math.min(4, s.length) as 1 | 2 | 3 | 4;
   if (/^\d$/.test(s)) return normalizePrice(Number(s));
-  if (/cheap|budget|low|barato|econ/.test(s)) return 1;
+  if (/cheap|budget|low|barato|econ|inexpensive|affordable/.test(s)) return 1;
   if (/mid|moderate|medio|medium/.test(s)) return 2;
-  if (/upscale|high|fine|caro/.test(s)) return 3;
+  if (/upscale|high|fine|caro|expensive|pricey/.test(s)) return 3;
   if (/lux|premium/.test(s)) return 4;
   throw new Error(`Unknown price "${input}". Use 1-4 or $-$$$$`);
 }

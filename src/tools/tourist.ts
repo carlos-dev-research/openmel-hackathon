@@ -2,7 +2,7 @@
 import { z } from "zod";
 import { db, getBusinessRow, toPlace } from "../db";
 import {
-  CATEGORIES, CategoryEnum, NEIGHBORHOODS, TZ, miamiNow, normalizeNeighborhood, normalizePrice, PriceInput,
+  CATEGORIES, CategoryEnum, NEIGHBORHOODS, TZ, miamiNow, normalizeCategory, normalizeNeighborhood, normalizePrice, PriceInput,
 } from "../schema";
 import { defineTool } from "./define";
 
@@ -52,7 +52,8 @@ export const searchPlaces = defineTool({
   name: "search_places",
   description: "Search Miami places (restaurants, cafés, bars, shops, sights, beaches). All filters optional. `query` matches name, description, tags, menu items and today's dish of the day. Results include open_now and today's update (dish of the day, availability).",
   input: z.object({
-    category: CategoryEnum.optional().describe("Section: food, cafe, nightlife, shopping, sights, outdoors"),
+    category: z.union([CategoryEnum, z.string()]).optional()
+      .describe("Section: food, cafe, nightlife, shopping, sights, outdoors (\"restaurant\" → food)"),
     neighborhood: NeighborhoodInput.optional(),
     query: z.string().optional().describe('Free text, e.g. "cuban", "rooftop", "ceviche"'),
     price_max: PriceInput.optional(),
@@ -62,7 +63,7 @@ export const searchPlaces = defineTool({
   run: ({ category, neighborhood, query, price_max, open_now, limit }) => {
     const where: string[] = [];
     const params: (string | number)[] = [];
-    if (category) { where.push("b.category = ?"); params.push(category); }
+    if (category) { where.push("b.category = ?"); params.push(normalizeCategory(category)); }
     if (neighborhood) { where.push("b.neighborhood = ?"); params.push(normalizeNeighborhood(neighborhood)); }
     if (price_max !== undefined) { where.push("b.price_level <= ?"); params.push(normalizePrice(price_max)); }
     if (query) {

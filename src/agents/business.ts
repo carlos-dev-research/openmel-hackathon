@@ -31,7 +31,7 @@ export async function businessChat(business_id: string | undefined, messages: Be
   const res = await runChat({
     system: SYSTEM,
     context: currentId
-      ? `This owner's business is already created with id "${currentId}". Use that id for every update.`
+      ? `This owner's business is already created with id ${JSON.stringify(currentId)}. Use that id for every update.`
       : "This owner has no listing yet.",
     tools,
     messages,

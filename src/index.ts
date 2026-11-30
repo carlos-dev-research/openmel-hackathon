@@ -46,8 +46,8 @@ api.get("/business/:id", (c) => {
 
 api.post("/chat/:role", async (c) => {
   const role = c.req.param("role");
-  const body = await c.req.json<{ session_id?: string; business_id?: string; messages?: any[] }>();
-  if (!body.session_id || !Array.isArray(body.messages) || body.messages.length === 0)
+  const body = await c.req.json<{ session_id?: string; business_id?: string; messages?: any[] } | null>().catch(() => null);
+  if (!body || typeof body.session_id !== "string" || !body.session_id || !Array.isArray(body.messages) || body.messages.length === 0)
     return c.json({ error: "session_id and messages are required" }, 400);
   try {
     if (role === "tourist") return c.json(await touristChat(body.session_id, body.messages));

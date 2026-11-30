@@ -16,7 +16,7 @@ const tools = touristAgentTools.map((t) => asRunnerTool(t));
 export function touristChat(session_id: string, messages: BetaMessageParam[]) {
   return runChat({
     system: SYSTEM,
-    context: `This visitor's session_id is "${session_id}" (use it for get_context and save_profile).`,
+    context: `This visitor's session_id is ${JSON.stringify(session_id)} (use it for get_context and save_profile).`,
     tools,
     messages,
   });

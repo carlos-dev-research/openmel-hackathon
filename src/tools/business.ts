@@ -30,7 +30,7 @@ export const upsertBusiness = defineTool({
     if (!existing) {
       if (!i.name || !i.category || !i.neighborhood)
         throw new Error("To create a business, name, category and neighborhood are required");
-      let id = slugify(i.name);
+      let id = slugify(i.name) || "business";
       while (getBusinessRow(id)) id += "-2";
       db.query(`INSERT INTO businesses (id, name, category, neighborhood, address, price_level, tags, description, hours)
                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`).run(

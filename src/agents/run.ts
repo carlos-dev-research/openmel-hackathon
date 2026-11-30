@@ -47,7 +47,19 @@ export async function runChat(opts: {
   });
   const final = await runner.runUntilDone();
   const messages = [...runner.params.messages];
+  if (final.stop_reason === "tool_use" && messages.at(-1)?.role !== "assistant") {
+    // max_iterations hit: history ends with tool results. Close the turn with plain text
+    // (re-pushing final.content would repeat its tool_use ids and break the next request).
+    const reply = "Sorry, that took me too many steps. Could you ask again a bit more simply? / ¿Me lo preguntas de otra forma?";
+    messages.push({ role: "assistant", content: reply });
+    return { reply, messages };
+  }
   if (messages.at(-1)?.role !== "assistant") messages.push({ role: "assistant", content: final.content });
+
+  if (final.stop_reason !== "refusal" && final.content.some((b) => b.type === "tool_use")) {
+    // Cut off mid tool call (e.g. max_tokens): an unanswered tool_use would 400 the next request, so drop this turn.
+    return { reply: "Sorry, I got cut off. Please send that again. / Se me cortó, ¿lo envías otra vez?", messages: opts.messages.slice(0, -1) };
+  }
 
   if (final.stop_reason === "refusal") {
     return {

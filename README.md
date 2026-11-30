@@ -22,6 +22,8 @@ We work across several AI agent environments, mainly **Mel** and **Claude** (Cla
 
 ## Run it
 
+Needs [Bun](https://bun.sh) 1.4 or newer and an Anthropic API key.
+
 ```bash
 bun install
 echo "ANTHROPIC_API_KEY=sk-ant-..." > .env   # or log in once with `ant auth login`
@@ -38,7 +40,7 @@ bun run dev                                   # http://localhost:3000
 ## MCP endpoints
 
 - `http://localhost:3000/mcp`: read tools for any AI agent (`list_sections`, `get_context`, `search_places`, `get_specials`, `get_business`)
-- `http://localhost:3000/mcp/business`: write tools for business owners' agents (`upsert_business`, `add_menu_items`, `log_update`)
+- `http://localhost:3000/mcp/business`: write tools for business owners' agents (`upsert_business`, `add_menu_items`, `log_update`, plus `get_business`)
 
 ```bash
 claude mcp add --transport http miami-guide http://localhost:3000/mcp

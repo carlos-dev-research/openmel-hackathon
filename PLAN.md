@@ -21,7 +21,7 @@ The target is for both scripts in [DEMO.md](DEMO.md) to run end-to-end on localh
 - [x] `src/tools/tourist.ts`
   - `get_context({session_id})`: Miami time and day, latest weather, saved profile
   - `search_places({neighborhood?, category?, query?, price_max?, open_now?})`
-  - `get_specials({date?, query?})`: today's dish of the day and availability (for example "ceviche")
+  - `get_specials({query?, neighborhood?})`: today's dish of the day and availability (for example "ceviche")
   - `get_business({id})`
   - `save_profile({session_id, profile})`
 - [x] `src/tools/business.ts`
@@ -41,15 +41,15 @@ The target is for both scripts in [DEMO.md](DEMO.md) to run end-to-end on localh
 
 ## Phase 5: Pages (5 min)
 - [x] `/`: hero ("Miami Local Guide: ask like a local"), a short explainer of the MCP, and two buttons
-- [x] `/tourist` and `/business`: the shared `Chat.tsx` (message list, input, send). A small inline script handles the `session_id` in localStorage and `fetch` to `/api/chat/:role`.
+- [x] `/tourist` and `/business`: `Tourist.tsx` and `Business.tsx` on a shared `Layout.tsx` (message list, input, send). `public/static/chat.js` handles the `session_id` in localStorage and `fetch` to `/api/chat/:role`.
 - [x] Business page: a side panel showing "Your MCP listing" (fetches `GET /api/business/:id` after each reply)
 
 ## Done =
-- [ ] Both scripts in DEMO.md pass in the browser
+- [x] Both scripts in DEMO.md pass in the browser
 - [x] `/mcp` answers the ceviche question from MCP Inspector or Claude Code
 
 ## Stretch (only if there's time left)
 - Live weather from Open-Meteo (free, no key) in place of the logged weather
-- [x] Show the MCP connection snippet on the landing page (`claude mcp add --transport http miami http://localhost:3000/mcp`)
+- [x] Show the MCP connection snippet on the landing page (`claude mcp add --transport http miami-guide http://localhost:3000/mcp`)
 - Per-business MCP resource: `miami://business/{id}`
 - Stream chat responses
