@@ -17,6 +17,12 @@ bun run seed                                  # creates data/miami.db with today
 bun run dev                                   # http://localhost:3000
 ```
 
+## Demo data
+
+[`data/seed.json`](data/seed.json) holds the demo data: 29 Miami businesses with menus and dishes of the day. **The data is AI-generated and fictional, made only for this demo.** The businesses, menus, prices, hours and specials are made up. Neighborhood names are real but nothing else is. Don't use it as a real travel guide.
+
+`bun run seed` builds `data/miami.db` from it and stamps the daily updates with today's date, so re-run it on each demo day.
+
 ## MCP endpoints
 
 - `http://localhost:3000/mcp`: read tools for any AI agent (`list_sections`, `get_context`, `search_places`, `get_specials`, `get_business`)
