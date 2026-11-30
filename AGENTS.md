@@ -49,10 +49,9 @@ src/
     Layout.tsx  Home.tsx  Tourist.tsx  Business.tsx
 public/static/chat.js  # vanilla chat client
 scripts/
-  generate-seed.ts  # one-off: Claude generates data/seed.json
   seed.ts           # loads seed.json into SQLite
 data/
-  seed.json         # committed; the generated demo data
+  seed.json         # committed demo data
   miami.db          # gitignored
 ```
 
@@ -72,7 +71,6 @@ data/
 
 ```bash
 bun install
-bun run seed:generate   # one-off, needs ANTHROPIC_API_KEY; writes data/seed.json
 bun run seed            # (re)creates data/miami.db from seed.json
 bun run dev             # bun --hot src/index.ts → http://localhost:3000
 bunx @modelcontextprotocol/inspector   # test /mcp manually

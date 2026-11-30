@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "bun --hot src/index.ts",
     "seed": "bun scripts/seed.ts",
-    "seed:generate": "bun scripts/generate-seed.ts",
     "typecheck": "bun check"
   },
   "devDependencies": {

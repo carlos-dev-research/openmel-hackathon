@@ -5,7 +5,7 @@ The target is for both scripts in [DEMO.md](DEMO.md) to run end-to-end on localh
 ## Phase 0: Scaffold (3 min)
 - [x] `bun init`, then add `hono @hono/mcp @modelcontextprotocol/sdk @anthropic-ai/sdk zod`
 - [x] `tsconfig.json`: `"jsx": "react-jsx"`, `"jsxImportSource": "hono/jsx"`, strict
-- [x] `package.json` scripts: `dev`, `seed`, `seed:generate`
+- [x] `package.json` scripts: `dev`, `seed`
 - [x] `.gitignore`: `node_modules`, `.env`, `data/miami.db`
 
 ## Phase 1: DB and seed data (7 min)
@@ -14,7 +14,7 @@ The target is for both scripts in [DEMO.md](DEMO.md) to run end-to-end on localh
   - `menu_items(id, business_id, name, description, price)`
   - `daily_updates(id, business_id, date, dish_of_day, availability, weather, note, created_at)`
   - `sessions(id, role, profile_json, updated_at)`
-- [ ] `scripts/generate-seed.ts`: one Claude call (structured output, JSON) that generates about 25 fictional Miami businesses across Brickell, South Beach, Wynwood, Little Havana and Coconut Grove, with menus and **today's** daily updates. Constraint: at least 2 restaurants have **ceviche** as today's dish of the day (for the demo). Writes `data/seed.json`.
+- [x] ~~`scripts/generate-seed.ts`~~ dropped: `data/seed.json` is committed (2 ceviche specials)
 - [x] `scripts/seed.ts`: drop, create and insert from `seed.json`. Dates are rewritten to *today*, so the demo works on any day.
 
 ## Phase 2: Tools (5 min)
@@ -50,6 +50,6 @@ The target is for both scripts in [DEMO.md](DEMO.md) to run end-to-end on localh
 
 ## Stretch (only if there's time left)
 - Live weather from Open-Meteo (free, no key) in place of the logged weather
-- Show the MCP connection snippet on the landing page (`claude mcp add --transport http miami http://localhost:3000/mcp`)
+- [x] Show the MCP connection snippet on the landing page (`claude mcp add --transport http miami http://localhost:3000/mcp`)
 - Per-business MCP resource: `miami://business/{id}`
 - Stream chat responses

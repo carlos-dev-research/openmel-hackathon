@@ -28,7 +28,7 @@ Setup: `bun run seed && bun run dev`, then open http://localhost:3000.
 1. On `/`, click **I'm a Business**.
 2. Type: **"Hi, I own a small Peruvian restaurant and want to be listed."**
    - Expected: the agent asks **one question at a time**: name, neighborhood, hours, price range, a few signature dishes.
-   - Sample answers: *"La Chalaca Miami"*, *"Little Havana"*, *"11am to 10pm, closed Mondays"*, *"$$"*, *"Lomo saltado, ají de gallina, leche de tigre"*.
+   - Sample answers: *"La Chalaca Miami"*, *"Little Havana"*, *"11am to 10pm, closed Tuesdays"*, *"$$"*, *"Lomo saltado, ají de gallina, leche de tigre"*.
    - As it goes, it calls `upsert_business` and `add_menu_items`. The **"Your MCP listing"** panel fills in.
 3. The agent asks about today. Type: **"Today's special is ceviche mixto, we have 6 tables free, it's sunny."**
    - Expected: the agent calls `log_update` (dish of day, availability, weather) and confirms: "You're live: tourists asking for ceviche today will see you."
