@@ -1,13 +1,8 @@
 # Miami Local Guide MCP
 
-A context-aware Miami guide that any AI agent can call through MCP.
+A Miami guide that any AI agent can call through MCP. Tourists get recommendations that fit the time, the weather and what's open now. Local businesses get listed and post daily specials just by chatting.
 
-- **Tourists** chat in English or Spanish. Recommendations fit the current time, the weather, what's open now and their saved preferences, and come from live local data.
-- **Businesses** get listed by chatting, then post daily updates like their dish of the day and how busy they are. A restaurant posts "ceviche mixto" and tourists find it seconds later.
-
-Built with Bun, Hono, SQLite and Claude, across several AI agent environments including Mel and Claude Code. The demo data is AI-generated and fictional.
-
-Built for the **OpenMel hackathon** (hosted by OpenMel).
+Built for the **OpenMel hackathon** with Mel and Claude Code. The demo data is AI-generated and fictional.
 
 ## Demo
 
