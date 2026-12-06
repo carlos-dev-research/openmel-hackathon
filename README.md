@@ -16,6 +16,20 @@ Built for the **OpenMel hackathon** with Mel and Claude Code. The demo data is A
 
 All screenshots are in [docs/media/](docs/media/).
 
+## Scope and design decisions
+
+This is a **hackathon demo, built in under an hour and not maintained**. The goal was for two demo scripts ([DEMO.md](DEMO.md)) to work end to end on localhost, not to build a production product.
+
+The architecture was chosen to fit that time limit:
+
+- **SQLite** (`bun:sqlite`, no ORM) with four tables, so there's no database server to set up.
+- **One Hono app** serves the pages, the JSON API and both MCP endpoints. It runs on **Bun** with no bundler, server-rendered JSX and a small vanilla chat script.
+- **No auth, no deployment and no tests** beyond the demo scripts and `curl` checks. A "session" is a random id in `localStorage`.
+- **The tools are defined once** and shared by the MCP server and the in-app chat agents.
+- **The data is fictional** and AI-generated, and the weather comes from a business's daily log instead of a live API.
+
+A production version would need a real database, authentication on `/mcp/business`, real business data, tests and hosting.
+
 ## How we build it
 
 We work across several AI agent environments, mainly **Mel** and **Claude** (Claude Code). All of them follow the same instructions in [AGENTS.md](AGENTS.md) (`CLAUDE.md` just imports it), so any agent can pick up where another left off. Progress is tracked in [PLAN.md](PLAN.md).
@@ -30,6 +44,8 @@ echo "ANTHROPIC_API_KEY=sk-ant-..." > .env   # or log in once with `ant auth log
 bun run seed                                  # creates data/miami.db with today's demo data
 bun run dev                                   # http://localhost:3000
 ```
+
+For pinned versions, a smoke-test script and known risks, see [REPRODUCE.md](REPRODUCE.md).
 
 ## Demo data
 
