@@ -31,18 +31,27 @@ export async function runChat(opts: {
   tools: ReturnType<typeof asRunnerTool>[];
   messages: BetaMessageParam[];
 }): Promise<ChatResult> {
+  // Thinking blocks are bound to the exact system prompt + earlier messages they were made under,
+  // so the history must stay append-only: the top-level system prompt never changes, and the
+  // per-request context (session id, business id) goes in as a mid-conversation system message,
+  // appended only when it differs from the last one already in the history.
+  const lastContext = [...opts.messages].reverse().find((m) => m.role === "system");
+  const lastText = typeof lastContext?.content === "string" ? lastContext.content : undefined;
+  const messages_in: BetaMessageParam[] =
+    lastText === opts.context ? opts.messages : [...opts.messages, { role: "system", content: opts.context }];
+
   const runner = client.beta.messages.toolRunner({
     model: MODEL,
     max_tokens: 16000,
     output_config: { effort: "low" },
-    betas: ["server-side-fallback-2026-07-01"],
+    // drop_block: chats saved before this fix (system prompt used to change mid-chat) degrade
+    // gracefully instead of failing with a 400.
+    thinking: { type: "adaptive", block_binding: { prefix_mismatch_behavior: "drop_block" } },
+    betas: ["server-side-fallback-2026-07-01", "thinking-binding-controls-2026-08-01"],
     fallbacks: "default", // if Opus declines, the API retries on a fallback model
-    system: [
-      { type: "text", text: opts.system, cache_control: { type: "ephemeral" } },
-      { type: "text", text: opts.context },
-    ],
+    system: [{ type: "text", text: opts.system, cache_control: { type: "ephemeral" } }],
     tools: opts.tools,
-    messages: opts.messages,
+    messages: messages_in,
     max_iterations: 10,
   });
   const final = await runner.runUntilDone();
